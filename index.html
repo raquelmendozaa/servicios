@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Burger Shop</title>
+</head>
+<body>
+
+    <div id="bienvenida" class="modal">
+        <div class="modal-content">
+            <h2>¡Bienvenido a Burger Shop!</h2>
+            <input type="text" id="nombre" placeholder="Nombre">
+            <input type="text" id="celular" placeholder="Celular">
+            <input type="text" id="direccion" placeholder="Dirección">
+            <button onclick="guardarDatos()">Entrar</button>
+        </div>
+    </div>
+
+    <header><h1>NUESTRAS HAMBURGUESAS</h1></header>
+
+    <main id="menu">
+        <div class="producto" onclick="seleccionar('Clásica', 70)">
+            <img src="https://via.placeholder.com/200" alt="Hamburguesa">
+            <h3>Hamburguesa Clásica</h3>
+            <p>$70</p>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+        <div class="producto" onclick="seleccionar('Hawaiana', 85)">
+            <img src="https://via.placeholder.com/200" alt="Hamburguesa">
+            <h3>Hamburguesa Hawaiana</h3>
+            <p>$85</p>
+            <button class="btn-comprar">Comprar</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
